@@ -1,13 +1,26 @@
-# Awesome JavaScript [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome JavaScript
 
-[![DOI](https://zenodo.org/badge/1031052753.svg)](https://doi.org/10.5281/zenodo.19680471) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1031052753.svg)](https://doi.org/10.5281/zenodo.19680471)
+
+## Table of Contents
+
+- [Libraries & Frameworks](#libraries-frameworks)
+- [Language Utilities](#language-utilities)
+- [Data Visualization](#data-visualization)
+- [Testing](#testing)
+- [Build Tools](#build-tools)
+- [Package Management](#package-management)
+- [Linting & Formatting](#linting-formatting)
+- [Documentation & Style Guides](#documentation-style-guides)
+- [Learning & Tutorials](#learning-tutorials)
+- [Podcasts & Blogs](#podcasts-blogs)
+- [Code Playgrounds](#code-playgrounds)
+- [Community](#community)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
@@ -16,22 +29,6 @@
 JavaScript is the backbone of the modern web, enabling interactivity, dynamic content, and a thriving ecosystem of tools and libraries.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Libraries & Frameworks](#libraries--frameworks)
-- [Language Utilities](#language-utilities)
-- [Data Visualization](#data-visualization)
-- [Testing](#testing)
-- [Build Tools](#build-tools)
-- [Package Management](#package-management)
-- [Linting & Formatting](#linting--formatting)
-- [Documentation & Style Guides](#documentation--style-guides)
-- [Learning & Tutorials](#learning--tutorials)
-- [Podcasts & Blogs](#podcasts--blogs)
-- [Code Playgrounds](#code-playgrounds)
-- [Community](#community)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Libraries & Frameworks
 
@@ -47,7 +44,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Ramda](https://ramdajs.com/) – A practical functional library for JavaScript programmers.
 - [Day.js](https://day.js.org/) – A fast 2kB alternative to Moment.js for parsing and manipulating dates.
 - [date-fns](https://date-fns.org/) – Modern JavaScript date utility library.
-  
+
 ## Data Visualization
 
 - [D3.js](https://d3js.org/) – A JavaScript library for manipulating documents based on data.
@@ -116,7 +113,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Awesome Node.js](https://github.com/brandonhimpfen/awesome-nodejs)** – A curated list of delightful Node.js packages and resources.
 - **[Awesome TypeScript](https://github.com/brandonhimpfen/awesome-typescript)** – A collection of awesome TypeScript resources.
 - **[Awesome Web Performance](https://github.com/brandonhimpfen/awesome-wpo)** – Resources for web performance optimization.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
@@ -125,4 +122,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
